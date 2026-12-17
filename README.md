@@ -23,4 +23,4 @@ Python, TypeScript, SQL, React, Vue, FastAPI, Django, Node.js, PostgreSQL, Tailw
 
 Outside of code I play volleyball and I'm learning Japanese.
 
-[Portfolio](https://sabir-abdalla.github.io/personal-website/) · [LinkedIn](https://www.linkedin.com/in/sabir-abdalla-869140438) · [Email](mailto:sabirabdalla14@hotmail.com)
+[Portfolio](https://sabir-abdalla.github.io/personal-website/) · [LinkedIn](https://www.linkedin.com/in/sabir-abdalla-869140438) 
