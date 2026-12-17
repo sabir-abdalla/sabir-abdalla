@@ -1,5 +1,3 @@
-# Sabir Abdalla
-
 I'm a computer science graduate from the University of Sussex, based in London. I build full stack web apps: FastAPI and Django APIs, React and Vue front ends, Postgres underneath, and a bit of machine learning where it helps. I care whether things actually work.
 
 
